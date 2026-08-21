@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Syne:wght@400;600;700&display=swap');
+
+/* This single import loads all of Tailwind v4 */
+@import "tailwindcss";
+
+/* This is the v4 replacement for tailwind.config.js */
+@theme {
+  --color-site-bg: #0A0B0E;
+  --color-site-surface: #14161C;
+  --color-site-primary: #FF4D00;
+  --color-site-secondary: #E8FF3D;
+  --color-site-text: #F2F3F7;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-site-bg text-site-text font-body m-0 p-0;
+}
